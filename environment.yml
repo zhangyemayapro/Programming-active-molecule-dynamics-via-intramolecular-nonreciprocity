@@ -1,0 +1,14 @@
+name: nonreciprocal-equilibrium
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - hoomd
+  - gsd
+  - signac
+  - signac-flow
+  - numpy
+  - scipy
+  - numba
+  - mpi4py
+  - psutil
